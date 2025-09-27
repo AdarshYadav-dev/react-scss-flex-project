@@ -1,16 +1,33 @@
-# React + Vite
+# React SCSS Flex Project 🚀
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A beginner-friendly **React + SCSS** project demonstrating the use of **Flexbox layout** with a Batman-themed design.  
+This project is perfect for practicing **React components, SCSS styling, and responsive layout building**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📸 Preview
+(Add a screenshot here later, e.g., `./screenshot.png`)
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Features
+- Built with **React (Vite / CRA)**  
+- Styling with **SCSS (Sass)**  
+- Flexbox-based responsive layout  
+- Clean and minimal design  
+- Beginner-friendly project structure  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## ⚙️ Installation & Setup
+
+1. Clone the repo:
+   ```bash
+   git clone https://github.com/AdarshYadav-dev/react-scss-flex-project.git
+   cd react-scss-flex-project
+   
+2. Install dependencies:
+
+npm install
